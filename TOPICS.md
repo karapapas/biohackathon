@@ -25,7 +25,7 @@ Working document to compare, score, and select our **Health** category topic for
 | 6 | **Oncology Targeted-Therapy Resistance** (`EGFR` / `ALK` / `KRAS` mutations) | Precision Medicine / Drug Resistance | 3–4/5 | 3/5 | 5/5 | 5/5 | Low–Medium | High | High | Very High (global clinical oncology) | 2 (Georgia) |
 | 7 | **Clinical Variant Interpretation (VUS → Structure)** (`G6PD`, `PAH`, or hemoglobinopathies) | Genetic / Molecular Health | 3–4/5 | 4/5 | 5/5 | 4/5 | Low–Medium | High | High | High (Mediterranean / Greek prevalence) | 2 (Georgia) |
 | 8 | **Protein Misfolding & Kinetic Stabilizers** (Transthyretin `TTR` amyloidosis) | Structural Disease Biology | 3/5 | 4/5 | 5/5 | 4/5 | Medium | High | High | Medium (rare/underdiagnosed disease) | 1 (Georgia) |
-| 9 | _[Add Team Idea #1]_ | _TBD_ | _/5_ | _/5_ | _/5_ | _/5_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
+| 9 | **KPC-2 Carbapenemase Variants & Ceftazidime-Avibactam Resistance** (`D179N` / `KPC-44` loop rearrangements) | Antibiotic AMR / Health (Official Example) | 5/5 | 4/5 | 5/5 | 5/5 | Low–Medium | High | High (published WT + mutant PDB structures) | Very High (#1 ICU threat in Greece — ECDC) | 5 (Georgia) |
 | 10 | _[Add Team Idea #2]_ | _TBD_ | _/5_ | _/5_ | _/5_ | _/5_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
 
 ---
