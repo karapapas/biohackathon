@@ -67,4 +67,4 @@ Working document to compare, score, and select our **Health** category topic for
 | _Member 2_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
 | _Member 3_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
 | _Member 4_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
-| _Member 5_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
+
