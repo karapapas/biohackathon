@@ -17,14 +17,14 @@ Working document to compare, score, and select our **Health** category topic for
 
 | # | Topic | Sub-Track | Relevance (30%) | Originality (20%) | Tools & Data Fit (20%) | Exploitation (15%) | Difficulty | Timeline Feasibility | Computational Verifiability | Regional / Public Health Impact | Team Interest (1–5) |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| 1 | **Antifungal Drug Resistance** (`Candida auris` / `Aspergillus fumigatus` `ERG11`/`FKS1`) | Non-Antibiotic AMR / One Health | 5/5 | 5/5 | 5/5 | 4/5 | Medium | High | High | High (WHO priority + agri-clinical azole link) | _TBD_ |
-| 2 | **Bacteriophage Endolysins / Tail-Fiber Engineering** (ESKAPE pathogens) | Non-Antibiotic AMR / Biologics | 5/5 | 5/5 | 4/5 | 5/5 | Medium–High | Medium–High | Medium–High | High (hospital MDR infections) | _TBD_ |
-| 3 | **Anti-Virulence & Biofilm Disruption** (*P. aeruginosa* `LasR`/`PqsR` quorum sensing) | Non-Antibiotic AMR | 5/5 | 4/5 | 5/5 | 4/5 | Medium | High | High | High (chronic & ICU infections) | _TBD_ |
-| 4 | **Antimicrobial Peptides (AMPs) Optimization** (stability & selectivity modeling) | Non-Antibiotic AMR | 4/5 | 4/5 | 4/5 | 4/5 | Medium–High | Medium | Medium | Medium–High | _TBD_ |
-| 5 | **West Nile Virus Protease (`NS2B-NS3`) Variants & Inhibitors** | Viral / Zoonotic One Health | 4/5 | 5/5 | 5/5 | 4/5 | Low–Medium | High | High | Very High (endemic in Central Macedonia / Greece) | _TBD_ |
-| 6 | **Oncology Targeted-Therapy Resistance** (`EGFR` / `ALK` / `KRAS` mutations) | Precision Medicine / Drug Resistance | 3–4/5 | 3/5 | 5/5 | 5/5 | Low–Medium | High | High | Very High (global clinical oncology) | _TBD_ |
-| 7 | **Clinical Variant Interpretation (VUS → Structure)** (`G6PD`, `PAH`, or hemoglobinopathies) | Genetic / Molecular Health | 3–4/5 | 4/5 | 5/5 | 4/5 | Low–Medium | High | High | High (Mediterranean / Greek prevalence) | _TBD_ |
-| 8 | **Protein Misfolding & Kinetic Stabilizers** (Transthyretin `TTR` amyloidosis) | Structural Disease Biology | 3/5 | 4/5 | 5/5 | 4/5 | Medium | High | High | Medium (rare/underdiagnosed disease) | _TBD_ |
+| 1 | **Antifungal Drug Resistance** (`Candida auris` / `Aspergillus fumigatus` `ERG11`/`FKS1`) | Non-Antibiotic AMR / One Health | 5/5 | 5/5 | 5/5 | 4/5 | Medium | High | High | High (WHO priority + agri-clinical azole link) | 5 (Georgia) |
+| 2 | **Bacteriophage Endolysins / Tail-Fiber Engineering** (ESKAPE pathogens) | Non-Antibiotic AMR / Biologics | 5/5 | 5/5 | 4/5 | 5/5 | Medium–High | Medium–High | Medium–High | High (hospital MDR infections) | 3 (Georgia) |
+| 3 | **Anti-Virulence & Biofilm Disruption** (*P. aeruginosa* `LasR`/`PqsR` quorum sensing) | Non-Antibiotic AMR | 5/5 | 4/5 | 5/5 | 4/5 | Medium | High | High | High (chronic & ICU infections) |5 (Georgia) |
+| 4 | **Antimicrobial Peptides (AMPs) Optimization** (stability & selectivity modeling) | Non-Antibiotic AMR | 4/5 | 4/5 | 4/5 | 4/5 | Medium–High | Medium | Medium | Medium–High | 4 (Georgia) |
+| 5 | **West Nile Virus Protease (`NS2B-NS3`) Variants & Inhibitors** | Viral / Zoonotic One Health | 4/5 | 5/5 | 5/5 | 4/5 | Low–Medium | High | High | Very High (endemic in Central Macedonia / Greece) | 4 (Georgia) |
+| 6 | **Oncology Targeted-Therapy Resistance** (`EGFR` / `ALK` / `KRAS` mutations) | Precision Medicine / Drug Resistance | 3–4/5 | 3/5 | 5/5 | 5/5 | Low–Medium | High | High | Very High (global clinical oncology) | 2 (Georgia) |
+| 7 | **Clinical Variant Interpretation (VUS → Structure)** (`G6PD`, `PAH`, or hemoglobinopathies) | Genetic / Molecular Health | 3–4/5 | 4/5 | 5/5 | 4/5 | Low–Medium | High | High | High (Mediterranean / Greek prevalence) | 2 (Georgia) |
+| 8 | **Protein Misfolding & Kinetic Stabilizers** (Transthyretin `TTR` amyloidosis) | Structural Disease Biology | 3/5 | 4/5 | 5/5 | 4/5 | Medium | High | High | Medium (rare/underdiagnosed disease) | 1 (Georgia) |
 | 9 | _[Add Team Idea #1]_ | _TBD_ | _/5_ | _/5_ | _/5_ | _/5_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
 | 10 | _[Add Team Idea #2]_ | _TBD_ | _/5_ | _/5_ | _/5_ | _/5_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
 
@@ -58,3 +58,13 @@ Working document to compare, score, and select our **Health** category topic for
 6. **Oncology Targeted-Therapy Resistance:** Compare wild-type vs. drug-resistant clinical variants of well-characterized cancer targets (`EGFR`, `ALK`, `KRAS`) using PDB + ColabFold + docking to explore next-gen or repurposed inhibitor hypotheses.
 7. **Clinical Variant Interpretation (VUS):** Build a reproducible structural pipeline (UniProt/BLAST conservation + AlphaFold confidence/stability shifts) to classify *Variants of Uncertain Significance* in Mediterranean-relevant genetic conditions (e.g., `G6PD`, `PAH`, thalassemia pathways).
 8. **Protein Misfolding & Kinetic Stabilizers (`TTR`):** Analyze pathogenic point mutations that destabilize the transthyretin tetramer and evaluate stabilizing binding-pocket interactions computationally.
+
+## Team Skills & Voting
+
+| Member | GitHub | Background / Expertise | Preferred Role | Top Pick (#) |
+| :--- | :--- | :--- | :--- | :-: |
+| Georgia Anastasini | @georganast12-rgb | 3rd-year Chemical Engineering (AUTH) — Organic Chemistry, Python (Pandas, NumPy, Scikit-Learn, YOLO), ROS, CV, Gazebo, ML, TEA | Data Analysis / AI Modeling  | #1 or #3 |
+| _Member 2_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
+| _Member 3_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
+| _Member 4_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
+| _Member 5_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
