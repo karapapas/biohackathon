@@ -63,7 +63,7 @@ Working document to compare, score, and select our **Health** category topic for
 
 | Member | GitHub | Background / Expertise | Preferred Role | Top Pick (#) |
 | :--- | :--- | :--- | :--- | :-: |
-| Georgia Anastasini | @georganast12-rgb | 3rd-year Chemical Engineering (AUTH) — Organic Chemistry, Python (Pandas, NumPy, Scikit-Learn, YOLO), ROS, CV, Gazebo, ML, TEA | Data Analysis / AI Modeling  | #1 or #3 |
+| Georgia Anastasini | @georganast12-rgb | 3rd-year Chemical Engineering (AUTH), Organic Chemistry, Python (Pandas, NumPy, Scikit-Learn, YOLO), ROS, CV, Gazebo, ML, TEA | Data Analysis / AI Modeling  | #1 or #3 |
 | _Member 2_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
 | _Member 3_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
 | _Member 4_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
